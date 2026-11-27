@@ -1,0 +1,10 @@
+{
+  "description": "An interactive cybersecurity training lab for students to investigate a simulated server, assess risks, practice ethical security decisions, and review their scored results.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
